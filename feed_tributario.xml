@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+  <channel>
+    <title>Actualizaciones Tributarias Colombia</title>
+    <link>https://github.com/anaxagoras79/notas-tributarias</link>
+    <description>Actualizaciones automáticas de DIAN, Consejo de Estado y Ministerio de Hacienda</description>
+    <language>es</language>
+    <lastBuildDate>Thu, 29 Jan 2026 23:26:28 </lastBuildDate>
+    <item>
+      <title>Concepto 100208192 - IVA en servicios digitales</title>
+      <link>https://www.dian.gov.co/normatividad/Paginas/Conceptos.aspx</link>
+      <guid isPermaLink="false">4b7b9d52c97a22a6a65b041749c3c1c0</guid>
+      <description>DIAN - Concepto
+
+La DIAN conceptúa sobre la tarifa de IVA aplicable a servicios de streaming prestados por no residentes.</description>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate>
+      <category>DIAN</category>
+      <category>Concepto</category>
+      <category>IVA</category>
+      <category>ServiciosDigitales</category>
+      <category>NoResidentes</category>
+      <category>Streaming</category>
+    </item>
+    <item>
+      <title>Resolución 000123 - Actualización tarifas IVA</title>
+      <link>https://www.dian.gov.co/normatividad/Paginas/Resoluciones.aspx</link>
+      <guid isPermaLink="false">7db934b65a1361c995a40784f4aef8ec</guid>
+      <description>DIAN - Resolución
+
+Actualización de las tarifas de IVA aplicables a ciertos productos y servicios.</description>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate>
+      <category>DIAN</category>
+      <category>Resolución</category>
+      <category>IVA</category>
+      <category>Tarifas</category>
+      <category>Resolución</category>
+    </item>
+    <item>
+      <title>Sentencia 25000-23-37-000-2023-00001-01 - IVA en exportaciones</title>
+      <link>https://www.consejodeestado.gov.co/</link>
+      <guid isPermaLink="false">9844f4d6a557b710495165444c38a15a</guid>
+      <description>Consejo de Estado - Sentencia
+
+El Consejo de Estado se pronuncia sobre los requisitos para aplicar tarifa 0% en exportación de servicios.</description>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate>
+      <category>Consejo de Estado</category>
+      <category>Sentencia</category>
+      <category>IVA</category>
+      <category>Exportación</category>
+      <category>Servicios</category>
+      <category>Jurisprudencia</category>
+    </item>
+    <item>
+      <title>Decreto 001 de 2026 - Reglamentación IVA</title>
+      <link>https://www.minhacienda.gov.co/</link>
+      <guid isPermaLink="false">1b2bc13fc41dd29c8d7e55c02ebf9eea</guid>
+      <description>Ministerio de Hacienda - Decreto
+
+Decreto reglamentario sobre aspectos del IVA en servicios digitales.</description>
+      <pubDate>Thu, 29 Jan 2026 00:00:00 +0000</pubDate>
+      <category>Ministerio de Hacienda</category>
+      <category>Decreto</category>
+      <category>IVA</category>
+      <category>Decreto</category>
+      <category>Reglamentación</category>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,63 @@
+# Configuración del Scraper Tributario
+# Edita este archivo para personalizar tu scraper
+
+# Estructura de directorios
+directorios:
+  base: "notas_tributarias"
+  dian:
+    - "Conceptos"
+    - "Resoluciones"
+    - "Circulares"
+  consejo_estado:
+    - "Sentencias"
+  minhacienda:
+    - "Decretos"
+    - "Resoluciones"
+
+# URLs de las fuentes
+fuentes:
+  dian:
+    conceptos: "https://www.dian.gov.co/normatividad/Paginas/Conceptos.aspx"
+    resoluciones: "https://www.dian.gov.co/normatividad/Paginas/Resoluciones.aspx"
+    circulares: "https://www.dian.gov.co/normatividad/Paginas/Circulares.aspx"
+  
+  consejo_estado:
+    sentencias: "https://www.consejodeestado.gov.co/relatoria/"
+  
+  minhacienda:
+    decretos: "https://www.minhacienda.gov.co/webcenter/portal/Minhacienda/pages_normatividad/decretos"
+    resoluciones: "https://www.minhacienda.gov.co/webcenter/portal/Minhacienda/pages_normatividad/resoluciones"
+
+# Configuración de scraping
+scraping:
+  user_agent: "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
+  timeout: 30
+  max_retries: 3
+  delay_between_requests: 2  # segundos
+
+# Configuración de RSS
+rss:
+  titulo: "Actualizaciones Tributarias Colombia"
+  descripcion: "Actualizaciones automáticas de DIAN, Consejo de Estado y Ministerio de Hacienda"
+  link: "https://github.com/TU_USUARIO/notas-tributarias"  # Actualiza con tu usuario
+  idioma: "es"
+
+# Filtros de contenido
+filtros:
+  palabras_clave:
+    - "IVA"
+    - "Renta"
+    - "GMF"
+    - "Retención"
+    - "Procedimiento"
+    - "Impuesto"
+  
+  excluir:
+    - "Derogado"
+    - "Anulado"
+
+# Notificaciones (futuro)
+notificaciones:
+  email: false
+  slack: false
+  telegram: false
